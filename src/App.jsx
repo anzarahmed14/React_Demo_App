@@ -17,8 +17,8 @@ function App() {
     <>
       <div>
       {/* <ParentComponentv3/> */}
-      {/* <CustomHookComponent/> */}
-      <UseMemoExampleComponent/>
+      <CustomHookComponent/>
+      {/* <UseMemoExampleComponent/> */}
       </div>
      
     </>
